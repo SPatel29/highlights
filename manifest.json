@@ -1,0 +1,9 @@
+{
+  "id": "highlights-to-claude",
+  "name": "Highlights to Claude",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Syncs one folder of web highlights to your own private server so Claude can read them and add new notes.",
+  "author": "You",
+  "isDesktopOnly": false
+}

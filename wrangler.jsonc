@@ -1,0 +1,6 @@
+{
+  "name": "highlights",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "d1_databases": [{ "binding": "DB", "database_name": "highlights","database_id": "37c430d1-0095-407d-87a6-9dd6bd3d6919" }]
+}
